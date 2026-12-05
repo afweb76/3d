@@ -1,0 +1,43 @@
+#Landside_Night.png
+
+LTAZ Kapadokya Airport - Landside Night Render
+================================================
+
+Render Description:
+- Time of night: Post-dusk, fully dark
+- Viewpoint: Eye-level, ground perspective looking toward terminal
+- Illumination: Artificial lighting only - LED pole lights and area lights
+- Key elements visible:
+  * Terminal building with illuminated signage
+  * Parking area lights activated
+  * Main road lit by directional lighting
+  * Glow from terminal interior windows
+  * Light reflections on wet asphalt (optional atmospheric effect)
+  * Activated direction arrows and signage
+  * Shadow patterns from lighting poles
+  * Few static vehicles with parking lights on
+
+Lighting Focus:
+- Light poles: 4-5 main area lights at ~4m height
+- Parking lot: Lower, more numerous lights for even coverage
+- Road: Directional illumination along main artery
+- Signage: Backlit or illuminated panels
+- Terminal: Window glow suggests internal activity
+
+Material Notes at Night:
+- Asphalt: May appear slightly darker, wet surface optional reflections
+- White markings: Illuminated by nearby lights, may have slight glow
+- Metal: Visible reflections from light fixtures
+- Glass: Window reflections of external lighting, some interior light leakage
+
+Render Specifications:
+- Resolution: 1920x1080 (minimum), 3840x2160 (preferred)
+- Lighting: High contrast between lit and shadow areas
+- Atmosphere: Subtle ambient occlusion, soft shadows
+- Glow effects: Light fixtures and illuminated signage
+
+Technical Notes:
+- Night render validates the lighting system placement and intensity
+- All artificial lights should have proper MSFS exporter settings
+- Shadow maps should not bleed excessively between objects
+- Color temperature: ~4000K-5000K for LED lighting

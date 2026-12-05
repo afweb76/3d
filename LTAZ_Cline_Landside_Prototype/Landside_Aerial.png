@@ -1,0 +1,46 @@
+#Landside_Aerial.png
+
+LTAZ Kapadokya Airport - Landside Aerial View
+================================================
+
+Render Description:
+- Viewpoint: Elevated aerial (45-60 degree angle), looking down on landside area
+- Time of day: Mid-morning, good lighting conditions
+- Key elements visible:
+  * Full layout of terminal frontage and surrounding landside
+  * Open-air parking field with organized parking spots
+  * Main vehicle road encircling the terminal drop-off/pick-up area
+  * Taxi/lane connectivity to runway/ apron area
+  * Road network connections to external highway/regional roads
+  * Landscape elements (trees, green areas)
+  * Parking barrier/entrance points visible from above
+  * Pedestrian pathways connecting terminal to parking
+  * Direction and signage systems
+  * Aircraft stands visible in background
+
+Layout Features Visible:
+- Terminal orientation and frontage dimensions
+- Parking grid layout and spot count
+- Road flow patterns (entry, exit, circulation)
+- Drop-off zones (short-term parking)
+- Long-term parking areas
+- External road connections
+
+Material and Visual Notes:
+- Aerial perspective shows overall layout efficiency
+- Color coding: different surface types (asphalt, concrete, landscaping)
+- Parking rows clearly delineated
+- Road network shows traffic flow direction
+- Green areas and tree clusters provide visual breathing room
+
+Render Specifications:
+- Resolution: 1920x1080 (minimum), 4K (preferred)
+- Perspective: 45-degree angled aerial, not straight top-down
+- Include some surrounding terrain/ground context
+- LOD considerations for MSFS format
+
+Technical Notes:
+- Aerial render useful for documentation and layout validation
+- Should show relationship between landside and airport perimeter
+- Reference: actual airport satellite imagery as baseline
+- All measurements and proportions based on 2026 airport layout

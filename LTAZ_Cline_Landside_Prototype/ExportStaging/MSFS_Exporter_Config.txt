@@ -1,0 +1,10 @@
+# MSFS glTF Exporter 3.3.2 - LTAZ Kapadokya Landside Configuration
+
+Exporter Version: 3.3.2
+Target Platform: MSFS 2020 and MSFS 2024
+Output Format: glTF 2.0
+
+[Configuration continues...]
+# MSFS Exporter Configuration
+Version: 3.3.2
+Target: MSFS 2020/2024

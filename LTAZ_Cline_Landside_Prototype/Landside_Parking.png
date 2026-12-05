@@ -1,0 +1,63 @@
+#Landside_Parking.png
+
+LTAZ Kapadokya Airport - Parking Area Detailed View
+========================================================
+
+Render Description:
+- Viewpoint: Ground level, within the parking area looking toward terminal
+- Time of day: Bright midday, clear sky
+- Key elements visible:
+  * Organized parking grid with marked spots
+  * Parking barrier/entrance at one end
+  * Direction arrows guiding parking
+  * Empty and parked vehicle spaces
+  * Disabled parking spaces near terminal
+  * Parking payment machine/desk
+  * Traffic flow patterns (entry/exit lanes)
+  * Landscape buffers and tree planting
+  * Road connection from external area
+  * Lighting poles (daylight mode, subtle)
+
+Parking Area Features:
+- Grid layout with clearly marked individual spots
+- Wheel stop barriers (subtle) at end of each row
+- Entrance barrier with payment ticket machine
+- Disabled parking: Wider spaces, blue signage, near terminal entrance
+- Direction arrows: Painted on surface showing entry/exit flow
+- Payment station: DHMİ tariff display
+- Tree planting: Every few rows for shade and aesthetics
+- External road connection for entry/exit
+
+Traffic Flow:
+- Entry: From external road, take ticket at barrier
+- Circulation: One-way rows, direction arrows
+- Exit: Pay at machine or barrier, exit within validation window
+- First 5 minutes free (quick drop-off/pick-up)
+- Daily rates: 140 TRY/hour, 480 TRY per day, monthly 6,140 TRY
+
+Visual Focus:
+- Parking organization and efficiency
+- Surface quality and markings condition
+- Interface between parking and terminal
+- Landscape integration
+- Lighting and shade patterns
+
+Material Notes:
+- Asphalt surface: Dark gray, aggregate texture, tire wear patterns
+- White markings: Crisp, slightly weathered edges
+- Blue disabled signs: Vibrant against gray background
+- Metal barriers: Gray with possible minor rust
+- Green landscaping: Varied plant types, seasonal appearance
+
+Render Specifications:
+- Resolution: 1920x1080 (minimum), 4K (preferred)
+- Focus: Parking row detail with terminal in background
+- Include parking machine and signage detail
+- Show both occupied and empty spaces
+
+Technical Notes:
+- Validates parking layout capacity and flow
+- Disabled parking compliance with accessibility standards
+- DHMİ tariff information visibility
+- Barrier system operation clarity
+- Traffic flow patterns and signage legibility

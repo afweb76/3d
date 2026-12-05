@@ -1,0 +1,50 @@
+LTAZ Kapadokya Airport References
+================================
+
+1. Official Airport Information
+   - ICAO: LTAZ, IATA: NAV
+   - Location: Nevşehir, Turkey
+   - Coordinates: 38° 46' 35" N, 34° 31' 35" E
+   - Elevation: ~942 m
+
+2. New Terminal (Phase 1, opened Feb 16, 2026)
+   - Size: 10,500 m²
+   - Replaced old 3,500 m² terminal
+   - Annual capacity: 700,000 -> 2,000,000 passengers
+   - Aircraft stands: 5 -> 9
+
+3. Landside References (Web Sources)
+   - https://www.nevsehirkapadokyahavalimani.com/en/nevsehir-airport-terminal/
+     - New terminal layout and facilities
+     - Opening hours, airline information
+   
+   - https://www.nevsehirkapadokyahavalimani.com/en/nevsehir-airport-parking/
+     - Open-air car park layout
+     - Barrier system and payment
+     - Tariff information (DHMİ rates)
+   
+   - Wikimedia Commons Category: Nevşehir Kapadokya Airport
+     - Historical photos (2013)
+     - Terminal building exterior
+   
+   - OpenStreetMap Relation: 1233783
+     - surrounding road network
+     - access paths
+
+4. Technical References
+   - DHMİ (State Airports Authority) tariff rates 2026
+   - MSFS glTF Exporter 3.3.2 documentation
+   - Blender 4.5 LTS PBR material standards
+
+5. Image References
+   - Nevşehir Kapadokya Airport 01.jpg (Wikimedia, 2013)
+   - Nevşehir Kapadokya Airport 02.jpg (Wikimedia, 2013)
+   - Airport approach aerial photographs (2024-2025)
+   - Modern airport parking lot reference images
+
+6. Design Notes
+   - All geometry based on observed satellite imagery and airport maps
+   - Parking: open-air, ticket-based barrier system
+   - Road width: ~8m main artery, narrower feeder roads
+   - Lighting: modern LED pole fixtures
+   - Signage: Turkish + English bilingual

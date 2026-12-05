@@ -1,0 +1,41 @@
+#Landside_Day.png
+
+LTAZ Kapadokya Airport - Landside Daytime Render
+================================================
+
+Render Description:
+- Time of day: Mid-afternoon (clear sky)
+- Viewpoint: Eye-level, ground perspective looking toward terminal
+- Illumination: Natural sunlight, soft shadows
+- Key elements visible:
+  * Main terminal building (new 10,500 m² phase 1)
+  * Open-air car park with marked parking spots
+  * Main vehicle road with lane markings
+  * Sidewalks with pedestrian crosswalk markings
+  * Parking barrier/entrance system
+  * Modern LED lighting poles (off during day)
+  * Direction signage (DEPARTURES/ARRIVALS in Turkish/English)
+  * Trees and landscape elements
+  * Static vehicles parked in designated areas
+  * Asphalt surface details (light wear, aggregate visible)
+  * Cimento/concrete sidewalk sections
+
+Material Notes:
+- Asphalt: Dark gray with subtle aggregate texture, slight oil stains
+- Concrete sidewalks: Light gray, expansion joints
+- Metal barriers: Brushed gray with slight rust spotting
+- White road markings: Crisp, slightly weathered
+- Green landscape: Varied shades, some dry seasonal tones
+- Blue sky with few clouds
+
+Render Specifications:
+- Resolution: 1920x1080 (minimum), 3840x2160 (preferred)
+- Engine: Cycles or Eevee (MSFS optimized)
+- LOD: LOD0 for close views
+- Post-processing: Mild color grading, contrast enhancement
+
+Technical Notes:
+- This render should match the actual airport appearance as of 2025-2026
+- Terminal frontage: ~34m width, ~105m length visible
+- Parking capacity shown: representative of Phase 1 (increased from 5 to 9 aircraft stands)
+- All signage in bilingual Turkish/English

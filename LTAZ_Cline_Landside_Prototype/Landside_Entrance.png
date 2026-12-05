@@ -1,0 +1,54 @@
+#Landside_Entrance.png
+
+LTAZ Kapadokya Airport - Terminal Entrance/Exit View
+========================================================
+
+Render Description:
+- Viewpoint: Ground level, approaching the terminal entrance
+- Direction: Vehicle entering the terminal drop-off zone
+- Time of day: Late afternoon, warm sun angles
+- Key elements visible:
+  * Terminal glass façade and main entrance
+  * Vehicle drop-off/pick-up canopy (if present)
+  * Taxi rank area
+  * Parking entrance barrier and ticket machine
+  * Direction signage (GİDENLER/DEPARTURES, GELİŞENLER/ARRIVALS)
+  * Pedestrian crosswalk at entrance
+  * Handicapped parking spaces near entrance
+  * Modern awnays/structures over drop-off area
+  * Surrounding pavement and road markings
+  * Lighting poles (daytime, soft shadows)
+
+Entrance Layout Features:
+- Drop-off zone: Short-term parking, 5-10 minute stay
+- Ticket barrier: Take ticket on entry, pay on exit
+- Information boards: Flight status, parking rates
+- Direction pillars: Turkish + English
+- Canopy structure: Modern design, partial coverage
+- Sidewalk: Connecting to pedestrian entrance
+
+Visual Focus:
+- Glass and metal terminal architecture
+- Warm daylight lighting
+- Vehicle and pedestrian traffic flow
+- Signage visibility from approaching angle
+- Interface between road and pedestrian areas
+
+Material Notes:
+- Glass curtain wall: Reflective with interior light glow
+- Metal canopy: Brushed finish, subtle reflections
+- Asphalt/concrete: Warm gray tones with wear patterns
+- White markings: Crisp, well-maintained
+- Vegetation: Softens hard architectural edges
+
+Render Specifications:
+- Resolution: 1920x1080 (minimum), 4K (preferred)
+- Field of view: ~60-70 degrees, approaching angle
+- Focus on entrance zone detail
+- Include context of surrounding landside
+
+Technical Notes:
+- Validates entrance design and traffic flow
+- Barrier and ticket system visibility
+- Signage legibility from vehicle approach angle
+- Pedestrian safety features visible
